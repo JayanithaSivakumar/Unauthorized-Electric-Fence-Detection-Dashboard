@@ -1,0 +1,819 @@
+{
+  "kpis": {
+    "total_fences": 50,
+    "unauthorized_detections": 7,
+    "alerts_triggered": 12,
+    "high_risk_locations": 6
+  },
+  "fences": [
+    {
+      "id": "FENCE-001",
+      "location": "Coimbatore Tech Park",
+      "lat": 10.991132153263674,
+      "lng": 76.99108660682319,
+      "status": "Normal",
+      "voltage": 7029.487507659945,
+      "last_updated": "2026-02-19 06:47:45"
+    },
+    {
+      "id": "FENCE-002",
+      "location": "Trichy Commercial District",
+      "lat": 10.751903225710471,
+      "lng": 78.66521791401338,
+      "status": "Unauthorized",
+      "voltage": 4465.883464155722,
+      "last_updated": "2026-02-19 05:57:45"
+    },
+    {
+      "id": "FENCE-003",
+      "location": "Vellore Storage Area",
+      "lat": 12.918333772061226,
+      "lng": 79.10883897277893,
+      "status": "Unauthorized",
+      "voltage": 3617.929963914694,
+      "last_updated": "2026-02-19 06:23:45"
+    },
+    {
+      "id": "FENCE-004",
+      "location": "Salem Warehouse Zone",
+      "lat": 11.684340863902332,
+      "lng": 78.17992583614769,
+      "status": "Normal",
+      "voltage": 4134.694848438854,
+      "last_updated": "2026-02-19 06:43:45"
+    },
+    {
+      "id": "FENCE-005",
+      "location": "Coimbatore Tech Park",
+      "lat": 11.017646968295427,
+      "lng": 77.00422189814616,
+      "status": "Normal",
+      "voltage": 7280.660729201883,
+      "last_updated": "2026-02-19 06:14:45"
+    },
+    {
+      "id": "FENCE-006",
+      "location": "Tirunelveli Factory Compound",
+      "lat": 8.74427117397446,
+      "lng": 77.78643768695498,
+      "status": "Normal",
+      "voltage": 3818.434028879956,
+      "last_updated": "2026-02-19 05:19:45"
+    },
+    {
+      "id": "FENCE-007",
+      "location": "Madurai Agricultural Field",
+      "lat": 9.974240532896482,
+      "lng": 78.09874388360397,
+      "status": "Normal",
+      "voltage": 7819.155504967008,
+      "last_updated": "2026-02-19 05:07:45"
+    },
+    {
+      "id": "FENCE-008",
+      "location": "Tirunelveli Factory Compound",
+      "lat": 8.710663190500885,
+      "lng": 77.71188183110549,
+      "status": "Normal",
+      "voltage": 6087.057071932319,
+      "last_updated": "2026-02-19 05:16:45"
+    },
+    {
+      "id": "FENCE-009",
+      "location": "Madurai Agricultural Field",
+      "lat": 9.927559813546235,
+      "lng": 78.16968090187258,
+      "status": "Normal",
+      "voltage": 6225.274326123478,
+      "last_updated": "2026-02-19 06:40:45"
+    },
+    {
+      "id": "FENCE-010",
+      "location": "Coimbatore Tech Park",
+      "lat": 11.04110814603556,
+      "lng": 76.97484432185556,
+      "status": "Unauthorized",
+      "voltage": 5126.831949275688,
+      "last_updated": "2026-02-19 05:53:45"
+    },
+    {
+      "id": "FENCE-011",
+      "location": "Trichy Commercial District",
+      "lat": 10.771836668679885,
+      "lng": 78.75210099575887,
+      "status": "Normal",
+      "voltage": 3248.3943387474674,
+      "last_updated": "2026-02-19 05:19:45"
+    },
+    {
+      "id": "FENCE-012",
+      "location": "Trichy Commercial District",
+      "lat": 10.770796688575121,
+      "lng": 78.74194200060741,
+      "status": "Normal",
+      "voltage": 3976.3194192010787,
+      "last_updated": "2026-02-19 05:01:45"
+    },
+    {
+      "id": "FENCE-013",
+      "location": "Coimbatore Tech Park",
+      "lat": 11.062974816956922,
+      "lng": 76.96298498564991,
+      "status": "Normal",
+      "voltage": 7381.5787610444395,
+      "last_updated": "2026-02-19 06:53:45"
+    },
+    {
+      "id": "FENCE-014",
+      "location": "Salem Warehouse Zone",
+      "lat": 11.704816720505383,
+      "lng": 78.11004454510707,
+      "status": "Normal",
+      "voltage": 3675.102151539146,
+      "last_updated": "2026-02-19 05:25:45"
+    },
+    {
+      "id": "FENCE-015",
+      "location": "Coimbatore Tech Park",
+      "lat": 11.054707004771792,
+      "lng": 76.91483064200034,
+      "status": "Normal",
+      "voltage": 2709.2144414177155,
+      "last_updated": "2026-02-19 06:03:45"
+    },
+    {
+      "id": "FENCE-016",
+      "location": "Trichy Commercial District",
+      "lat": 10.748826726800813,
+      "lng": 78.67987130403434,
+      "status": "Normal",
+      "voltage": 5195.298243833356,
+      "last_updated": "2026-02-19 06:30:45"
+    },
+    {
+      "id": "FENCE-017",
+      "location": "Tirunelveli Factory Compound",
+      "lat": 8.726054447729211,
+      "lng": 77.77752484038955,
+      "status": "Normal",
+      "voltage": 7716.172728479836,
+      "last_updated": "2026-02-19 05:17:45"
+    },
+    {
+      "id": "FENCE-018",
+      "location": "Coimbatore Tech Park",
+      "lat": 10.969792833372118,
+      "lng": 76.93426686039608,
+      "status": "Unauthorized",
+      "voltage": 5444.320675861369,
+      "last_updated": "2026-02-19 06:50:45"
+    },
+    {
+      "id": "FENCE-019",
+      "location": "Tirunelveli Factory Compound",
+      "lat": 8.749148640679586,
+      "lng": 77.79668836789257,
+      "status": "Normal",
+      "voltage": 6048.927573603676,
+      "last_updated": "2026-02-19 06:26:45"
+    },
+    {
+      "id": "FENCE-020",
+      "location": "Trichy Commercial District",
+      "lat": 10.8344041093762,
+      "lng": 78.70082247284996,
+      "status": "Normal",
+      "voltage": 4899.42296261145,
+      "last_updated": "2026-02-19 06:41:45"
+    },
+    {
+      "id": "FENCE-021",
+      "location": "Coimbatore Tech Park",
+      "lat": 10.973760561800953,
+      "lng": 76.931003304035,
+      "status": "Normal",
+      "voltage": 6343.432582220751,
+      "last_updated": "2026-02-19 06:42:45"
+    },
+    {
+      "id": "FENCE-022",
+      "location": "Salem Warehouse Zone",
+      "lat": 11.655207812457451,
+      "lng": 78.17275636439561,
+      "status": "Unauthorized",
+      "voltage": 2164.1827919770553,
+      "last_updated": "2026-02-19 05:37:45"
+    },
+    {
+      "id": "FENCE-023",
+      "location": "Madurai Agricultural Field",
+      "lat": 9.884907726032072,
+      "lng": 78.12819499419632,
+      "status": "Normal",
+      "voltage": 2264.494398283913,
+      "last_updated": "2026-02-19 06:50:45"
+    },
+    {
+      "id": "FENCE-024",
+      "location": "Chennai Industrial Zone",
+      "lat": 13.127369295581305,
+      "lng": 80.27054643943431,
+      "status": "Normal",
+      "voltage": 4940.725097088095,
+      "last_updated": "2026-02-19 05:30:45"
+    },
+    {
+      "id": "FENCE-025",
+      "location": "Salem Warehouse Zone",
+      "lat": 11.653680937066039,
+      "lng": 78.1523102963227,
+      "status": "Normal",
+      "voltage": 4507.994146975727,
+      "last_updated": "2026-02-19 06:58:45"
+    },
+    {
+      "id": "FENCE-026",
+      "location": "Vellore Storage Area",
+      "lat": 12.88053852664208,
+      "lng": 79.0916662999407,
+      "status": "Normal",
+      "voltage": 7583.477773597,
+      "last_updated": "2026-02-19 05:13:45"
+    },
+    {
+      "id": "FENCE-027",
+      "location": "Tirunelveli Factory Compound",
+      "lat": 8.735108379061186,
+      "lng": 77.80518483567734,
+      "status": "Normal",
+      "voltage": 3448.0751518178413,
+      "last_updated": "2026-02-19 06:41:45"
+    },
+    {
+      "id": "FENCE-028",
+      "location": "Tirunelveli Factory Compound",
+      "lat": 8.755985533951666,
+      "lng": 77.75293646295644,
+      "status": "Unauthorized",
+      "voltage": 2932.3905361404777,
+      "last_updated": "2026-02-19 05:50:45"
+    },
+    {
+      "id": "FENCE-029",
+      "location": "Coimbatore Tech Park",
+      "lat": 11.008382433764332,
+      "lng": 76.92100340576243,
+      "status": "Normal",
+      "voltage": 4789.821481166806,
+      "last_updated": "2026-02-19 05:32:45"
+    },
+    {
+      "id": "FENCE-030",
+      "location": "Coimbatore Tech Park",
+      "lat": 10.983174909119594,
+      "lng": 76.92444125073621,
+      "status": "Normal",
+      "voltage": 4785.090467757382,
+      "last_updated": "2026-02-19 05:03:45"
+    },
+    {
+      "id": "FENCE-031",
+      "location": "Coimbatore Tech Park",
+      "lat": 11.018668960852017,
+      "lng": 76.9942122538565,
+      "status": "Normal",
+      "voltage": 3175.0352132369003,
+      "last_updated": "2026-02-19 06:33:45"
+    },
+    {
+      "id": "FENCE-032",
+      "location": "Madurai Agricultural Field",
+      "lat": 9.970519558291969,
+      "lng": 78.10089154643082,
+      "status": "Normal",
+      "voltage": 3378.143472305671,
+      "last_updated": "2026-02-19 05:34:45"
+    },
+    {
+      "id": "FENCE-033",
+      "location": "Madurai Agricultural Field",
+      "lat": 9.954062423514744,
+      "lng": 78.13477961220892,
+      "status": "Normal",
+      "voltage": 5588.97895877498,
+      "last_updated": "2026-02-19 05:22:45"
+    },
+    {
+      "id": "FENCE-034",
+      "location": "Vellore Storage Area",
+      "lat": 12.937994267083765,
+      "lng": 79.15492014658959,
+      "status": "Normal",
+      "voltage": 6576.3322245544105,
+      "last_updated": "2026-02-19 05:21:45"
+    },
+    {
+      "id": "FENCE-035",
+      "location": "Salem Warehouse Zone",
+      "lat": 11.645496169599268,
+      "lng": 78.17755836426964,
+      "status": "Normal",
+      "voltage": 7295.436459733754,
+      "last_updated": "2026-02-19 06:35:45"
+    },
+    {
+      "id": "FENCE-036",
+      "location": "Madurai Agricultural Field",
+      "lat": 9.962670377904042,
+      "lng": 78.15821328216596,
+      "status": "Normal",
+      "voltage": 6582.292231073109,
+      "last_updated": "2026-02-19 06:05:45"
+    },
+    {
+      "id": "FENCE-037",
+      "location": "Chennai Industrial Zone",
+      "lat": 13.080752823894462,
+      "lng": 80.26868980554978,
+      "status": "Normal",
+      "voltage": 6772.085682433536,
+      "last_updated": "2026-02-19 06:50:45"
+    },
+    {
+      "id": "FENCE-038",
+      "location": "Trichy Commercial District",
+      "lat": 10.828059511169533,
+      "lng": 78.70335404579014,
+      "status": "Normal",
+      "voltage": 4164.559510342081,
+      "last_updated": "2026-02-19 05:18:45"
+    },
+    {
+      "id": "FENCE-039",
+      "location": "Vellore Storage Area",
+      "lat": 12.908397021800555,
+      "lng": 79.1077432760333,
+      "status": "Normal",
+      "voltage": 7083.045993720253,
+      "last_updated": "2026-02-19 05:22:45"
+    },
+    {
+      "id": "FENCE-040",
+      "location": "Coimbatore Tech Park",
+      "lat": 10.968471794519509,
+      "lng": 76.97774933515774,
+      "status": "Normal",
+      "voltage": 7582.961793020476,
+      "last_updated": "2026-02-19 05:21:45"
+    },
+    {
+      "id": "FENCE-041",
+      "location": "Trichy Commercial District",
+      "lat": 10.818516965737704,
+      "lng": 78.72205901907994,
+      "status": "Normal",
+      "voltage": 5403.84309899168,
+      "last_updated": "2026-02-19 06:28:45"
+    },
+    {
+      "id": "FENCE-042",
+      "location": "Vellore Storage Area",
+      "lat": 12.94101225575011,
+      "lng": 79.17492859524302,
+      "status": "Normal",
+      "voltage": 2325.4465444203665,
+      "last_updated": "2026-02-19 05:17:45"
+    },
+    {
+      "id": "FENCE-043",
+      "location": "Chennai Industrial Zone",
+      "lat": 13.105828582689059,
+      "lng": 80.3028092338429,
+      "status": "Unauthorized",
+      "voltage": 7427.7967638045175,
+      "last_updated": "2026-02-19 05:16:45"
+    },
+    {
+      "id": "FENCE-044",
+      "location": "Chennai Industrial Zone",
+      "lat": 13.088160729321983,
+      "lng": 80.2864833877461,
+      "status": "Normal",
+      "voltage": 6958.007829808583,
+      "last_updated": "2026-02-19 06:24:45"
+    },
+    {
+      "id": "FENCE-045",
+      "location": "Vellore Storage Area",
+      "lat": 12.953232347912467,
+      "lng": 79.17274153928182,
+      "status": "Normal",
+      "voltage": 4319.014930647597,
+      "last_updated": "2026-02-19 06:35:45"
+    },
+    {
+      "id": "FENCE-046",
+      "location": "Coimbatore Tech Park",
+      "lat": 11.057770385325705,
+      "lng": 77.00329901806509,
+      "status": "Normal",
+      "voltage": 3578.9282638059785,
+      "last_updated": "2026-02-19 06:04:45"
+    },
+    {
+      "id": "FENCE-047",
+      "location": "Vellore Storage Area",
+      "lat": 12.867680673984024,
+      "lng": 79.1742662836255,
+      "status": "Normal",
+      "voltage": 5761.29431442885,
+      "last_updated": "2026-02-19 05:19:45"
+    },
+    {
+      "id": "FENCE-048",
+      "location": "Salem Warehouse Zone",
+      "lat": 11.708303686090055,
+      "lng": 78.11127277727566,
+      "status": "Normal",
+      "voltage": 7392.7022436534035,
+      "last_updated": "2026-02-19 06:27:45"
+    },
+    {
+      "id": "FENCE-049",
+      "location": "Trichy Commercial District",
+      "lat": 10.750205016021969,
+      "lng": 78.7270167554685,
+      "status": "Normal",
+      "voltage": 7549.7906654086955,
+      "last_updated": "2026-02-19 06:22:45"
+    },
+    {
+      "id": "FENCE-050",
+      "location": "Chennai Industrial Zone",
+      "lat": 13.082270287954891,
+      "lng": 80.22082717399364,
+      "status": "Normal",
+      "voltage": 6526.554601153946,
+      "last_updated": "2026-02-19 06:10:45"
+    }
+  ],
+  "voltage_data": [
+    {
+      "time": "07:00",
+      "pulse": 3226.8429522748497,
+      "continuous": 5894.679491111887
+    },
+    {
+      "time": "07:30",
+      "pulse": 3835.7208824442764,
+      "continuous": 4238.253333426207
+    },
+    {
+      "time": "08:00",
+      "pulse": 4987.174962771207,
+      "continuous": 5367.071572819461
+    },
+    {
+      "time": "08:30",
+      "pulse": 4424.5574614274665,
+      "continuous": 4155.662086462984
+    },
+    {
+      "time": "09:00",
+      "pulse": 4903.046899276982,
+      "continuous": 5824.0033966021365
+    },
+    {
+      "time": "09:30",
+      "pulse": 4783.856048471972,
+      "continuous": 4310.6140931809105
+    },
+    {
+      "time": "10:00",
+      "pulse": 3689.315187009536,
+      "continuous": 4594.523169965144
+    },
+    {
+      "time": "10:30",
+      "pulse": 4451.0434966283665,
+      "continuous": 4985.910187240848
+    },
+    {
+      "time": "11:00",
+      "pulse": 4502.421836541718,
+      "continuous": 4010.257501020313
+    },
+    {
+      "time": "11:30",
+      "pulse": 4628.89019184297,
+      "continuous": 4481.917491726805
+    },
+    {
+      "time": "12:00",
+      "pulse": 3070.351924557366,
+      "continuous": 4292.5948992576705
+    },
+    {
+      "time": "12:30",
+      "pulse": 3127.3671683924335,
+      "continuous": 4651.925038318434
+    },
+    {
+      "time": "13:00",
+      "pulse": 4794.646161824214,
+      "continuous": 5733.205178470422
+    },
+    {
+      "time": "13:30",
+      "pulse": 4807.541921420725,
+      "continuous": 4921.2742688033295
+    },
+    {
+      "time": "14:00",
+      "pulse": 3816.46267283417,
+      "continuous": 5023.574414770268
+    },
+    {
+      "time": "14:30",
+      "pulse": 3734.7983353512386,
+      "continuous": 4040.2646590739228
+    },
+    {
+      "time": "15:00",
+      "pulse": 3531.159702082863,
+      "continuous": 5559.719891660611
+    },
+    {
+      "time": "15:30",
+      "pulse": 3886.605145577988,
+      "continuous": 4348.674324554172
+    },
+    {
+      "time": "16:00",
+      "pulse": 3080.066752237545,
+      "continuous": 5686.786094389372
+    },
+    {
+      "time": "16:30",
+      "pulse": 3572.882567742141,
+      "continuous": 4644.439865109261
+    },
+    {
+      "time": "17:00",
+      "pulse": 3188.4762942054804,
+      "continuous": 5672.588108152068
+    },
+    {
+      "time": "17:30",
+      "pulse": 4995.982415598504,
+      "continuous": 5155.139985797901
+    },
+    {
+      "time": "18:00",
+      "pulse": 4815.413502356747,
+      "continuous": 5087.253636171127
+    },
+    {
+      "time": "18:30",
+      "pulse": 3221.869705183751,
+      "continuous": 5878.14891455922
+    },
+    {
+      "time": "19:00",
+      "pulse": 3047.932275180803,
+      "continuous": 4097.655619342526
+    },
+    {
+      "time": "19:30",
+      "pulse": 3431.7442809717477,
+      "continuous": 5934.075746089852
+    },
+    {
+      "time": "20:00",
+      "pulse": 3722.098202134494,
+      "continuous": 4664.438760700919
+    },
+    {
+      "time": "20:30",
+      "pulse": 4165.846575252477,
+      "continuous": 4427.488278292072
+    },
+    {
+      "time": "21:00",
+      "pulse": 3579.5515567814987,
+      "continuous": 5525.3731279233825
+    },
+    {
+      "time": "21:30",
+      "pulse": 4771.025814881064,
+      "continuous": 5396.235815753376
+    },
+    {
+      "time": "22:00",
+      "pulse": 3096.328707502502,
+      "continuous": 5742.21000708533
+    },
+    {
+      "time": "22:30",
+      "pulse": 4077.1502033704064,
+      "continuous": 5482.2522700819445
+    },
+    {
+      "time": "23:00",
+      "pulse": 4825.383129707989,
+      "continuous": 5461.644830379475
+    },
+    {
+      "time": "23:30",
+      "pulse": 4298.734874941555,
+      "continuous": 5445.893566876812
+    },
+    {
+      "time": "00:00",
+      "pulse": 4558.004774412488,
+      "continuous": 5924.915625826742
+    },
+    {
+      "time": "00:30",
+      "pulse": 4307.341718218584,
+      "continuous": 5534.823132269269
+    },
+    {
+      "time": "01:00",
+      "pulse": 3334.979405731484,
+      "continuous": 4605.738879913799
+    },
+    {
+      "time": "01:30",
+      "pulse": 4843.103460248706,
+      "continuous": 4994.516735051323
+    },
+    {
+      "time": "02:00",
+      "pulse": 3685.9884568893963,
+      "continuous": 4952.154611659496
+    },
+    {
+      "time": "02:30",
+      "pulse": 4911.949382558718,
+      "continuous": 4634.496129676707
+    },
+    {
+      "time": "03:00",
+      "pulse": 3081.380626736962,
+      "continuous": 5131.008905933207
+    },
+    {
+      "time": "03:30",
+      "pulse": 4851.2395575867695,
+      "continuous": 5466.097860107493
+    },
+    {
+      "time": "04:00",
+      "pulse": 4839.552227782968,
+      "continuous": 4565.433409903828
+    },
+    {
+      "time": "04:30",
+      "pulse": 4346.777214840328,
+      "continuous": 5279.96737588092
+    },
+    {
+      "time": "05:00",
+      "pulse": 4471.388578556107,
+      "continuous": 5994.139041174046
+    },
+    {
+      "time": "05:30",
+      "pulse": 3814.5791677654993,
+      "continuous": 5547.530154758894
+    },
+    {
+      "time": "06:00",
+      "pulse": 4293.804922106375,
+      "continuous": 5748.127138056494
+    },
+    {
+      "time": "06:30",
+      "pulse": 4775.07032587702,
+      "continuous": 5098.646169622316
+    }
+  ],
+  "unauthorized_by_location": {
+    "Trichy Commercial District": 1,
+    "Vellore Storage Area": 1,
+    "Coimbatore Tech Park": 2,
+    "Salem Warehouse Zone": 1,
+    "Tirunelveli Factory Compound": 1,
+    "Chennai Industrial Zone": 1
+  },
+  "event_logs": [
+    {
+      "fence_id": "FENCE-002",
+      "location": "Trichy Commercial District",
+      "timestamp": "2026-02-19 05:57:45",
+      "status": "Unauthorized",
+      "alert": "HIGH"
+    },
+    {
+      "fence_id": "FENCE-003",
+      "location": "Vellore Storage Area",
+      "timestamp": "2026-02-19 06:23:45",
+      "status": "Unauthorized",
+      "alert": "HIGH"
+    },
+    {
+      "fence_id": "FENCE-010",
+      "location": "Coimbatore Tech Park",
+      "timestamp": "2026-02-19 05:53:45",
+      "status": "Unauthorized",
+      "alert": "HIGH"
+    },
+    {
+      "fence_id": "FENCE-018",
+      "location": "Coimbatore Tech Park",
+      "timestamp": "2026-02-19 06:50:45",
+      "status": "Unauthorized",
+      "alert": "HIGH"
+    },
+    {
+      "fence_id": "FENCE-022",
+      "location": "Salem Warehouse Zone",
+      "timestamp": "2026-02-19 05:37:45",
+      "status": "Unauthorized",
+      "alert": "HIGH"
+    },
+    {
+      "fence_id": "FENCE-028",
+      "location": "Tirunelveli Factory Compound",
+      "timestamp": "2026-02-19 05:50:45",
+      "status": "Unauthorized",
+      "alert": "HIGH"
+    },
+    {
+      "fence_id": "FENCE-043",
+      "location": "Chennai Industrial Zone",
+      "timestamp": "2026-02-19 05:16:45",
+      "status": "Unauthorized",
+      "alert": "HIGH"
+    }
+  ],
+  "recent_alerts": [
+    {
+      "fence_id": "FENCE-018",
+      "location": "Coimbatore Tech Park",
+      "message": "Voltage anomaly detected",
+      "time": "2026-02-19 06:45:45",
+      "severity": "HIGH"
+    },
+    {
+      "fence_id": "FENCE-022",
+      "location": "Salem Warehouse Zone",
+      "message": "Tampering attempt detected",
+      "time": "2026-02-19 06:45:45",
+      "severity": "HIGH"
+    },
+    {
+      "fence_id": "FENCE-022",
+      "location": "Salem Warehouse Zone",
+      "message": "Tampering attempt detected",
+      "time": "2026-02-19 06:43:45",
+      "severity": "HIGH"
+    },
+    {
+      "fence_id": "FENCE-018",
+      "location": "Coimbatore Tech Park",
+      "message": "Tampering attempt detected",
+      "time": "2026-02-19 06:30:45",
+      "severity": "CRITICAL"
+    },
+    {
+      "fence_id": "FENCE-003",
+      "location": "Vellore Storage Area",
+      "message": "Illegal fence installation",
+      "time": "2026-02-19 06:16:45",
+      "severity": "HIGH"
+    },
+    {
+      "fence_id": "FENCE-002",
+      "location": "Trichy Commercial District",
+      "message": "Tampering attempt detected",
+      "time": "2026-02-19 05:52:45",
+      "severity": "CRITICAL"
+    },
+    {
+      "fence_id": "FENCE-018",
+      "location": "Coimbatore Tech Park",
+      "message": "Unauthorized fence detected",
+      "time": "2026-02-19 05:35:45",
+      "severity": "HIGH"
+    },
+    {
+      "fence_id": "FENCE-043",
+      "location": "Chennai Industrial Zone",
+      "message": "Tampering attempt detected",
+      "time": "2026-02-19 04:19:45",
+      "severity": "MEDIUM"
+    }
+  ]
+}
